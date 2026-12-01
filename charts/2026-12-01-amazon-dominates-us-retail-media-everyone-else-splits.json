@@ -1,0 +1,35 @@
+{
+  "issueDate": "2026-12-01",
+  "story": {
+    "id": "10749",
+    "title": "Where power in commerce is moving",
+    "publisher": "ShiSh S."
+  },
+  "spec": {
+    "storyId": "10749",
+    "kind": "bar",
+    "title": "Amazon dominates US retail media; everyone else splits the rest",
+    "subtitle": "Share of US retail media spend by network, 2025",
+    "unit": "%",
+    "points": [
+      {
+        "label": "Amazon",
+        "value": 78,
+        "evidence": "Amazon capturing 78 percent of US retail media spend in 2025",
+        "highlight": true
+      },
+      {
+        "label": "All others combined",
+        "value": 15,
+        "evidence": "which left just under 15 percent for every other network combined",
+        "highlight": false
+      },
+      {
+        "label": "Walmart",
+        "value": 7.5,
+        "evidence": "Walmart another 7.5 percent",
+        "highlight": false
+      }
+    ]
+  }
+}
