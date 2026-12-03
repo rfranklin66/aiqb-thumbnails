@@ -1,0 +1,23 @@
+{
+  "issueDate": "2026-12-04",
+  "story": {
+    "id": "11314",
+    "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+    "publisher": "latent_space"
+  },
+  "spec": {
+    "storyId": "11314",
+    "kind": "stat",
+    "title": "Most web traffic is already post-quantum: 73% at Cloudflare as NSA urges a rush",
+    "subtitle": "Share of human traffic reaching Cloudflare's network that uses post-quantum encryption, per Cloudflare, at the NSA advisory",
+    "unit": "%",
+    "points": [
+      {
+        "label": "Human traffic to Cloudflare using post-quantum encryption",
+        "value": 73,
+        "evidence": "Cloudflare says 73% of human traffic reaching its network already uses post-quantum encryption",
+        "highlight": true
+      }
+    ]
+  }
+}
