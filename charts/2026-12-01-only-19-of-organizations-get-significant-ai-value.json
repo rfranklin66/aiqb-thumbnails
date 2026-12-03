@@ -1,0 +1,29 @@
+{
+  "issueDate": "2026-12-01",
+  "story": {
+    "id": "10975",
+    "title": "The AI-First Practices Every Organization Should Adopt",
+    "publisher": "Gartner Research"
+  },
+  "spec": {
+    "storyId": "10975",
+    "kind": "bar",
+    "title": "Only 19% of organizations get significant AI value, while 49% get little or none",
+    "subtitle": "Share of organizations by reported business value from their AI investments, per Gartner research",
+    "unit": "%",
+    "points": [
+      {
+        "label": "Little to no value",
+        "value": 49,
+        "evidence": "Only 19% of organizations report significant business value from AI investments, while 49% report little to no value.",
+        "highlight": false
+      },
+      {
+        "label": "Significant value",
+        "value": 19,
+        "evidence": "Only 19% of organizations report significant business value from AI investments, while 49% report little to no value.",
+        "highlight": true
+      }
+    ]
+  }
+}
