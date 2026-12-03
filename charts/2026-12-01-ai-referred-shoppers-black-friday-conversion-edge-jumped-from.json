@@ -1,0 +1,27 @@
+{
+  "issueDate": "2026-12-01",
+  "story": {
+    "id": "10921",
+    "title": "🤖 Shoppers From AI Converted 68% Better on Black Friday",
+    "publisher": "The AI Break"
+  },
+  "spec": {
+    "storyId": "10921",
+    "kind": "column",
+    "title": "AI-referred shoppers' Black Friday conversion edge jumped from 38% to 68% in a year",
+    "subtitle": "How much better shoppers sent by AI tools converted than all other shoppers on Black Friday, per Adobe",
+    "unit": "%",
+    "points": [
+      {
+        "label": "Black Friday, a year ago",
+        "value": 38,
+        "evidence": "Shoppers who came from AI tools converted 68% better than everyone else on Black Friday, up from 38% a year ago, Adobe says."
+      },
+      {
+        "label": "Black Friday, this year",
+        "value": 68,
+        "evidence": "Shoppers who came from AI tools converted 68% better than everyone else on Black Friday"
+      }
+    ]
+  }
+}
