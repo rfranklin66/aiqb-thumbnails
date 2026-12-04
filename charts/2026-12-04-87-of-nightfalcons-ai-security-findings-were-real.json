@@ -1,0 +1,23 @@
+{
+  "issueDate": "2026-12-04",
+  "story": {
+    "id": "11442",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "publisher": "openai"
+  },
+  "spec": {
+    "storyId": "11442",
+    "kind": "stat",
+    "title": "87% of NightFalcon's AI security findings were real vulnerabilities, later fixed",
+    "subtitle": "Share of NightFalcon findings confirmed as vulnerabilities and fixed in Intuit's own use; the rest were assessed benign",
+    "unit": "%",
+    "points": [
+      {
+        "label": "Findings confirmed as vulnerabilities and fixed",
+        "value": 87,
+        "evidence": "Intuit reports that 87% of NightFalcon findings were confirmed vulnerabilities that were fixed, with the remainder assessed as benign.",
+        "highlight": true
+      }
+    ]
+  }
+}
