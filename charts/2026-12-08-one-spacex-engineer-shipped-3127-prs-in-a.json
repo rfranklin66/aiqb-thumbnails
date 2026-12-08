@@ -1,0 +1,28 @@
+{
+  "issueDate": "2026-12-08",
+  "story": {
+    "id": "11708",
+    "title": "Anatomy of an AI Software Factory",
+    "publisher": "daily_dose_ds"
+  },
+  "spec": {
+    "storyId": "11708",
+    "kind": "bar",
+    "title": "One SpaceX engineer shipped 3,127 PRs in a month; her team shipped about 11,000",
+    "subtitle": "Pull requests shipped to production in October by SpaceX principal engineer Lauren Tan and her team, using an agent-driven process",
+    "unit": "",
+    "points": [
+      {
+        "label": "Her team",
+        "value": 11000,
+        "evidence": "she shipped 3,127 pull requests to production in October, and her team about 11,000"
+      },
+      {
+        "label": "Lauren Tan",
+        "value": 3127,
+        "evidence": "she shipped 3,127 pull requests to production in October, and her team about 11,000",
+        "highlight": true
+      }
+    ]
+  }
+}
