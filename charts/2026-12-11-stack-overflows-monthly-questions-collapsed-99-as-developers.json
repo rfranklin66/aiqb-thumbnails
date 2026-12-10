@@ -1,0 +1,29 @@
+{
+  "issueDate": "2026-12-11",
+  "story": {
+    "id": "11707",
+    "title": "Software Ate the World. Now It’s Starving to Death.",
+    "publisher": "Andrew Wilkinson"
+  },
+  "spec": {
+    "storyId": "11707",
+    "kind": "column",
+    "title": "Stack Overflow's monthly questions collapsed 99% as developers turned to AI",
+    "subtitle": "Questions posted to Stack Overflow per month, at peak versus today, as reported by Andrew Wilkinson",
+    "unit": "",
+    "points": [
+      {
+        "label": "Peak",
+        "value": 200000,
+        "evidence": "falling from over 200,000 a month to around 1,400",
+        "highlight": false
+      },
+      {
+        "label": "Now",
+        "value": 1400,
+        "evidence": "falling from over 200,000 a month to around 1,400",
+        "highlight": true
+      }
+    ]
+  }
+}
