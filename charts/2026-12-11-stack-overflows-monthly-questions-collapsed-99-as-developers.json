@@ -9,19 +9,18 @@
     "storyId": "11707",
     "kind": "column",
     "title": "Stack Overflow's monthly questions collapsed 99% as developers turned to AI",
-    "subtitle": "Questions posted to Stack Overflow per month, at peak versus today, as reported by Andrew Wilkinson",
+    "subtitle": "Questions posted to Stack Overflow per month, at its peak vs. now",
     "unit": "",
     "points": [
       {
         "label": "Peak",
         "value": 200000,
-        "evidence": "falling from over 200,000 a month to around 1,400",
-        "highlight": false
+        "evidence": "Monthly questions collapsed by 99% from its peak—falling from over 200,000 a month to around 1,400"
       },
       {
         "label": "Now",
         "value": 1400,
-        "evidence": "falling from over 200,000 a month to around 1,400",
+        "evidence": "Monthly questions collapsed by 99% from its peak—falling from over 200,000 a month to around 1,400",
         "highlight": true
       }
     ]
