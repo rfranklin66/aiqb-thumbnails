@@ -1,0 +1,33 @@
+{
+  "issueDate": "2026-12-11",
+  "story": {
+    "id": "12192",
+    "title": "Lessons from re:Invent: Context is now infrastructure, and infrastructure drifts",
+    "publisher": "Barr Moses"
+  },
+  "spec": {
+    "storyId": "12192",
+    "kind": "column",
+    "title": "Business context lifted BBVA's loan-risk agent from 54% to as high as 97% accuracy",
+    "subtitle": "BBVA loan-risk agent accuracy: raw data, mapped to its ontology, then with expert corrections (AWS re:Invent 2026)",
+    "unit": "%",
+    "points": [
+      {
+        "label": "Before context mapping",
+        "value": 54,
+        "evidence": "BBVA, saw its loan-risk agent jump from 54% accuracy to 89% once its data sources were mapped to BBVA’s own policies and business ontology"
+      },
+      {
+        "label": "Mapped to BBVA ontology",
+        "value": 89,
+        "evidence": "BBVA, saw its loan-risk agent jump from 54% accuracy to 89% once its data sources were mapped to BBVA’s own policies and business ontology"
+      },
+      {
+        "label": "With expert corrections (testing)",
+        "value": 97,
+        "evidence": "It is now testing at up to 97% as specialist corrections feed back into the graph.",
+        "highlight": true
+      }
+    ]
+  }
+}
