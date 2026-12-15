@@ -1,0 +1,41 @@
+{
+  "issueDate": "2026-12-15",
+  "story": {
+    "id": "7191",
+    "title": "Alex Issakova’s Post",
+    "publisher": "Alex Issakova"
+  },
+  "spec": {
+    "storyId": "7191",
+    "kind": "column",
+    "title": "Nearly half of companies now build AI into how work gets done",
+    "subtitle": "Share of companies at each MIT CISR AI maturity stage, 2025, from a study of 152 companies",
+    "unit": "%",
+    "points": [
+      {
+        "label": "Experimenting",
+        "value": 13,
+        "evidence": "Experimenting: 13%",
+        "highlight": false
+      },
+      {
+        "label": "Running pilots",
+        "value": 23,
+        "evidence": "Running pilots: 23%",
+        "highlight": false
+      },
+      {
+        "label": "AI built into work",
+        "value": 46,
+        "evidence": "Building AI into how work gets done: 46%",
+        "highlight": true
+      },
+      {
+        "label": "AI in every decision",
+        "value": 18,
+        "evidence": "AI in every decision: 18%",
+        "highlight": false
+      }
+    ]
+  }
+}
