@@ -1,0 +1,35 @@
+{
+  "issueDate": "2026-12-15",
+  "story": {
+    "id": "12809",
+    "title": "Prompt.",
+    "publisher": "ruben_hassid"
+  },
+  "spec": {
+    "storyId": "12809",
+    "kind": "bar",
+    "title": "Rules written as a list hit 97% accuracy; told as a story, AI does worse than guessing",
+    "subtitle": "Share of correct answers from 3 AIs, by how prompt rules were written, per a recent arXiv paper cited by Ruben Hassid",
+    "unit": "%",
+    "points": [
+      {
+        "label": "Rules as a list",
+        "value": 97,
+        "evidence": "Written as a list of rules → 97% right.",
+        "highlight": true
+      },
+      {
+        "label": "Random guessing",
+        "value": 33,
+        "evidence": "Written as a story → 3 AIs get 32% right. Guessing gets 33%.",
+        "highlight": false
+      },
+      {
+        "label": "Rules as a story",
+        "value": 32,
+        "evidence": "Written as a story → 3 AIs get 32% right.",
+        "highlight": false
+      }
+    ]
+  }
+}
