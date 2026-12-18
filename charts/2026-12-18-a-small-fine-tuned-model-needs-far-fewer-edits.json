@@ -1,0 +1,29 @@
+{
+  "issueDate": "2026-12-18",
+  "story": {
+    "id": "13269",
+    "title": "How to Fine-Tune an Open-Weight Model for Your Product | Every",
+    "publisher": "Every"
+  },
+  "spec": {
+    "storyId": "13269",
+    "kind": "bar",
+    "title": "A small fine-tuned model needs far fewer edits than the big API model it replaced",
+    "subtitle": "Edits needed per 100 words of dictated text in offline evals by a blinded AI grader, Every's Monologue app, 2026",
+    "unit": "",
+    "points": [
+      {
+        "label": "Old API pipeline",
+        "value": 13.6,
+        "evidence": "6.2 versus 13.6 per 100 words, as estimated by a blinded AI grader",
+        "highlight": false
+      },
+      {
+        "label": "Fine-tuned model",
+        "value": 6.2,
+        "evidence": "6.2 versus 13.6 per 100 words, as estimated by a blinded AI grader",
+        "highlight": true
+      }
+    ]
+  }
+}
