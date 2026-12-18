@@ -1,0 +1,29 @@
+{
+  "issueDate": "2026-12-18",
+  "story": {
+    "id": "13093",
+    "title": "How to measure a team that can build anything",
+    "publisher": "Jeff Gothelf"
+  },
+  "spec": {
+    "storyId": "13093",
+    "kind": "bar",
+    "title": "AI agents lifted commits 240%, but releases rose only 30%",
+    "subtitle": "Increase in code commits vs software releases after agent adoption at Microsoft, as reported by former employee Christian Bird",
+    "unit": "%",
+    "points": [
+      {
+        "label": "Commits",
+        "value": 240,
+        "evidence": "agent usage raised commits at his former employer 240% while releases only increased by 30%",
+        "highlight": false
+      },
+      {
+        "label": "Releases",
+        "value": 30,
+        "evidence": "agent usage raised commits at his former employer 240% while releases only increased by 30%",
+        "highlight": true
+      }
+    ]
+  }
+}
