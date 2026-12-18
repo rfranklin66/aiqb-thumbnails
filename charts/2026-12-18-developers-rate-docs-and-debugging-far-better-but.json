@@ -1,0 +1,51 @@
+{
+  "issueDate": "2026-12-18",
+  "story": {
+    "id": "13343",
+    "title": "The Atlassian AI SDLC Index",
+    "publisher": "Inside Atlassian"
+  },
+  "spec": {
+    "storyId": "13343",
+    "kind": "dumbbell",
+    "title": "Developers rate docs and debugging far better, but incident handling slipped",
+    "subtitle": "Average company's share of developers rating each aspect favorably, Aug–Oct 2025 vs 2026, Atlassian AI SDLC Index",
+    "unit": "%",
+    "points": [
+      {
+        "label": "Documentation",
+        "value": 47.7,
+        "value2": 60.4,
+        "evidence": "Documentation 47.7 60.4 12.7 Improved"
+      },
+      {
+        "label": "Production debugging",
+        "value": 52.9,
+        "value2": 61.6,
+        "evidence": "Production debugging 52.9 61.6 8.7 Improved"
+      },
+      {
+        "label": "Dev environment",
+        "value": 61,
+        "value2": 68.1,
+        "evidence": "Dev environment 61 68.1 7.1 Improved"
+      },
+      {
+        "label": "Local iteration speed",
+        "value": 77.3,
+        "value2": 74.6,
+        "evidence": "Local iteration speed 77.3 74.6 -2.7 Declined"
+      },
+      {
+        "label": "Incident handling",
+        "value": 87.3,
+        "value2": 84.4,
+        "evidence": "Incident handling 87.3 84.4 -2.9 Declined"
+      }
+    ],
+    "series": {
+      "before": "2025",
+      "after": "2026"
+    }
+  }
+}
