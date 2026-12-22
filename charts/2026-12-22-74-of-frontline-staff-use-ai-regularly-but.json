@@ -1,0 +1,29 @@
+{
+  "issueDate": "2026-12-22",
+  "story": {
+    "id": "13527",
+    "title": "Till Schmid’s Post",
+    "publisher": "Till Schmid"
+  },
+  "spec": {
+    "storyId": "13527",
+    "kind": "bar",
+    "title": "74% of frontline staff use AI regularly, but only 36% of employees feel properly trained",
+    "subtitle": "Share of frontline employees using AI regularly vs. share of all employees feeling properly trained (BCG, cited by Till Schmid)",
+    "unit": "%",
+    "points": [
+      {
+        "label": "Frontline employees using AI regularly",
+        "value": 74,
+        "evidence": "BCG: 74% of frontline employees use AI regularly.",
+        "highlight": false
+      },
+      {
+        "label": "All employees who feel properly trained",
+        "value": 36,
+        "evidence": "Only 36% of all employees feel properly trained.",
+        "highlight": true
+      }
+    ]
+  }
+}
