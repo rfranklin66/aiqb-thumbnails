@@ -1,0 +1,32 @@
+{
+  "issueDate": "2026-12-25",
+  "story": {
+    "id": "13881",
+    "title": "[AINews] The $100M market for your company's data",
+    "publisher": "latent_space"
+  },
+  "spec": {
+    "storyId": "13881",
+    "kind": "column",
+    "title": "735 of 861 simulated attacks slipped past blockers, and monitoring flagged none",
+    "subtitle": "METR simulated attacks on Anthropic's internal agent ensembles, by how far they got, from a 10+ week embedded audit",
+    "unit": "",
+    "points": [
+      {
+        "label": "Simulated attacks run",
+        "value": 861,
+        "evidence": "Across 861 simulated attacks, 735 bypassed real-time blockers, 17 reached humans"
+      },
+      {
+        "label": "Bypassed real-time blockers",
+        "value": 735,
+        "evidence": "Across 861 simulated attacks, 735 bypassed real-time blockers, 17 reached humans"
+      },
+      {
+        "label": "Reached humans",
+        "value": 17,
+        "evidence": "Across 861 simulated attacks, 735 bypassed real-time blockers, 17 reached humans"
+      }
+    ]
+  }
+}
