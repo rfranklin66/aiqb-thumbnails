@@ -1,0 +1,28 @@
+{
+  "issueDate": "2026-12-25",
+  "story": {
+    "id": "14097",
+    "title": "AI Native: Enterprise Evolution · Lecture 5 | How to Make Enterprise AI Transformation Actually Land",
+    "publisher": "Hast"
+  },
+  "spec": {
+    "storyId": "14097",
+    "kind": "column",
+    "title": "Capturing unwritten rules more than doubled the AI's reconciliation success",
+    "subtitle": "Automated accounts-receivable reconciliation rate at a trading company, before and after an engineer logged shadow rules",
+    "unit": "%",
+    "points": [
+      {
+        "label": "Before shadow rules",
+        "value": 40,
+        "evidence": "The automated reconciliation rate jumped from under 40% to 85% on the spot."
+      },
+      {
+        "label": "After shadow rules",
+        "value": 85,
+        "evidence": "The automated reconciliation rate jumped from under 40% to 85% on the spot.",
+        "highlight": true
+      }
+    ]
+  }
+}
