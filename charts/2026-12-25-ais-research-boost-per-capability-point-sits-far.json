@@ -1,0 +1,35 @@
+{
+  "issueDate": "2026-12-25",
+  "story": {
+    "id": "13993",
+    "title": "Anthropic's New AI Research Data Looks Remarkably Similar to OpenAI and Google's",
+    "publisher": "tldr"
+  },
+  "spec": {
+    "storyId": "13993",
+    "kind": "bar",
+    "title": "AI's research boost per capability point sits far below the takeoff threshold",
+    "subtitle": "Productivity gain per ECI point measured inside OpenAI and Anthropic, vs estimated thresholds for self-sustaining AI self-improvement",
+    "unit": "%",
+    "points": [
+      {
+        "label": "Threshold, author's estimate",
+        "value": 19,
+        "evidence": "I think the number is probably more like 19%",
+        "highlight": false
+      },
+      {
+        "label": "Self-sustaining threshold (Cunningham et al.)",
+        "value": 15,
+        "evidence": "if each additional point of ECI increases productivity by 15% or more, that could lead to a self-sustaining AI self-improvement loop",
+        "highlight": false
+      },
+      {
+        "label": "Measured gain inside OpenAI and Anthropic",
+        "value": 3.5,
+        "evidence": "at around 3.5% of productivity gain per point of ECI gain",
+        "highlight": true
+      }
+    ]
+  }
+}
