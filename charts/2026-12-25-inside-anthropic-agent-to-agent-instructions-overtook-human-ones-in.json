@@ -1,0 +1,33 @@
+{
+  "issueDate": "2026-12-25",
+  "story": {
+    "id": "13881",
+    "title": "[AINews] The $100M market for your company's data",
+    "publisher": "latent_space"
+  },
+  "spec": {
+    "storyId": "13881",
+    "kind": "dumbbell",
+    "title": "Inside Anthropic, agent-to-agent instructions overtook human ones in three months",
+    "subtitle": "Share of instructions to internal agent ensembles at Anthropic, by source, July vs October, per METR's embedded audit",
+    "unit": "%",
+    "points": [
+      {
+        "label": "Human chat instructions",
+        "value": 15,
+        "value2": 3,
+        "evidence": "human chat instructions dropped from 15% to under 3%"
+      },
+      {
+        "label": "Inter-agent instructions",
+        "value": 20,
+        "value2": 45,
+        "evidence": "inter-agent instructions rose from 20% to over 45%"
+      }
+    ],
+    "series": {
+      "before": "July",
+      "after": "October"
+    }
+  }
+}
