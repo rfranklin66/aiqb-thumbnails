@@ -1,0 +1,53 @@
+{
+  "issueDate": "2026-12-29",
+  "story": {
+    "id": "14190",
+    "title": "The State of AI Coding 2026",
+    "publisher": "Job Rietbergen"
+  },
+  "spec": {
+    "storyId": "14190",
+    "kind": "column",
+    "title": "Open-weight models' share of AI coding tokens rose from 26.8% to 71.5% in 2026",
+    "subtitle": "Open-weight models' weekly share of tokens processed on the Kilo coding platform, selected weeks, January to December 2026",
+    "unit": "%",
+    "points": [
+      {
+        "label": "Jan 5",
+        "value": 26.8,
+        "evidence": "Open-weight share climbed from 26.8% in the week of January 5 to 64.6% three weeks later.",
+        "highlight": false
+      },
+      {
+        "label": "3 weeks later",
+        "value": 64.6,
+        "evidence": "Open-weight share climbed from 26.8% in the week of January 5 to 64.6% three weeks later.",
+        "highlight": false
+      },
+      {
+        "label": "Aug 10 (peak)",
+        "value": 96,
+        "evidence": "From July 6 through August 23, it stayed above 90%, peaking at 96% in the week of August 10.",
+        "highlight": true
+      },
+      {
+        "label": "Sep 28 (dip)",
+        "value": 35.3,
+        "evidence": "In the week of September 28, open-weight share fell from 69.6% to 35.3%, before rebounding to 82.6% the following week.",
+        "highlight": false
+      },
+      {
+        "label": "Following week",
+        "value": 82.6,
+        "evidence": "In the week of September 28, open-weight share fell from 69.6% to 35.3%, before rebounding to 82.6% the following week.",
+        "highlight": false
+      },
+      {
+        "label": "Final week",
+        "value": 71.5,
+        "evidence": "By the final week of the reporting period, open-weight models processed 5.50 trillion tokens, or 71.5% of the total.",
+        "highlight": false
+      }
+    ]
+  }
+}
