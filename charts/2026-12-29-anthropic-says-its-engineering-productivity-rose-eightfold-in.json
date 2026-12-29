@@ -1,0 +1,28 @@
+{
+  "issueDate": "2026-12-29",
+  "story": {
+    "id": "14185",
+    "title": "AI for Business Leaders: How to Stay Current When AI Changes Fast",
+    "publisher": "Chris B. Kennedy"
+  },
+  "spec": {
+    "storyId": "14185",
+    "kind": "column",
+    "title": "Anthropic says its engineering productivity rose eightfold in 18 months",
+    "subtitle": "Engineering productivity multiple at Anthropic, 18 months ago vs now, as cited by Chris B. Kennedy",
+    "unit": "x",
+    "points": [
+      {
+        "label": "18 months ago",
+        "value": 1,
+        "evidence": "Anthropic has increased from 1x to now 8x engineering productivity just over a period of 18 months"
+      },
+      {
+        "label": "Now",
+        "value": 8,
+        "evidence": "Anthropic has increased from 1x to now 8x engineering productivity just over a period of 18 months",
+        "highlight": true
+      }
+    ]
+  }
+}
